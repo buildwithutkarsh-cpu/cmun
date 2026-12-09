@@ -5,7 +5,7 @@ import { useEffect } from "react";
 // (progress through the viewport, and how centered) on tagged elements.
 export default function ScrollFX() {
   useEffect(() => {
-    const els = [...document.querySelectorAll(".slide,.sr b,.dt .g")];
+    const els = [...document.querySelectorAll(".slide,.sr b,.dt .g,.band span")];
     const root = document.documentElement;
     let queued = false;
     const update = () => {
